@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <title>Connections - Yousuf & Rushmia's Wedding</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <button class="menu-btn">☰</button>
+                <div class="logo">
+                    <span class="logo-icon">💑</span>
+                    <span class="logo-text">Wedding Games</span>
+                </div>
+                <div class="header-spacer"></div>
+            </div>
+        </header>
+
+        <!-- Main Game -->
+        <main class="main-content">
+            <div class="game-wrapper">
+                <div class="game-header">
+                    <h1 class="game-title">Connections</h1>
+                    <div class="game-date">Yousuf & Rushmia's Wedding</div>
+                </div>
+
+                <div class="game-instructions">
+                    Create four groups of four!
+                </div>
+
+                <!-- Game Board -->
+                <div class="game-board" id="gameBoard">
+                    <!-- Words will be inserted here -->
+                </div>
+
+                <!-- Mistakes Indicator -->
+                <div class="mistakes-container">
+                    <span class="mistakes-label">Mistakes Remaining:</span>
+                    <div class="mistakes-dots" id="mistakesDots">
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                </div>
+
+                <!-- Control Buttons -->
+                <div class="controls">
+                    <button class="control-btn" id="shuffleBtn">Shuffle</button>
+                    <button class="control-btn" id="deselectBtn">Deselect All</button>
+                    <button class="control-btn submit-btn" id="submitBtn" disabled>Submit</button>
+                </div>
+
+                <!-- Messages -->
+                <div class="message-area" id="messageArea"></div>
+
+                <!-- Found Categories -->
+                <div class="found-categories" id="foundCategories"></div>
+
+                <!-- View Results Button (hidden initially) -->
+                <div class="results-container" id="resultsContainer" style="display: none;">
+                    <button class="control-btn view-results-btn" id="viewResultsBtn">View Results</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/game.js"></script>
+</body>
+</html>
