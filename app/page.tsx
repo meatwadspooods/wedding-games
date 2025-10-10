@@ -146,7 +146,7 @@ export default function Home() {
           <h1 className="text-black text-4xl font-semibold my-4 ml-4">
             Connections
           </h1>
-          <hr className="mb-4 md:mb-4 w-full"></hr>
+          <hr className="mb-4 md:mb-4 w-full border-black"></hr>
           <div className="text-center p-8">
             <h2 className="text-black text-2xl sm:text-3xl font-semibold mb-6 whitespace-nowrap">
               🎉Game Complete!🎉
@@ -174,7 +174,7 @@ export default function Home() {
         <h1 className="text-black text-4xl font-semibold my-4 ml-4">
           Connections
         </h1>
-        <hr className="mb-4 md:mb-4 w-full"></hr>
+        <hr className="mb-4 md:mb-4 w-full border-black"></hr>
         <h1 className="text-black mb-4">Create four groups of four (lifers)!</h1>
         <div className="relative w-full">
           <Popup show={popupState.show} message={popupState.message} />
