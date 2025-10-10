@@ -148,7 +148,7 @@ export default function Home() {
           </h1>
           <hr className="mb-4 md:mb-4 w-full"></hr>
           <div className="text-center p-8">
-            <h2 className="text-black text-3xl font-semibold mb-6">
+            <h2 className="text-black text-2xl sm:text-3xl font-semibold mb-6 whitespace-nowrap">
               🎉Game Complete!🎉
             </h2>
             <div className="bg-green-100 rounded-lg p-6 mb-4">
