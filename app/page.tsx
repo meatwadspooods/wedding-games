@@ -138,7 +138,7 @@ export default function Home() {
         <hr className="mb-4 md:mb-4 w-full"></hr>
         <div className="text-center p-8">
           <h2 className="text-black text-2xl font-semibold mb-4">
-            You've already played!
+            You&apos;ve already played!
           </h2>
           <p className="text-black mb-4">
             This puzzle can only be solved once. Thanks for playing!
