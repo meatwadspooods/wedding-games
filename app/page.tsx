@@ -2,6 +2,7 @@
 
 import { useCallback, useState } from "react";
 import ControlButton from "./_components/button/control-button";
+import EmojiRain from "./_components/emoji-rain";
 import Grid from "./_components/game/grid";
 import GameLostModal from "./_components/modal/game-lost-modal";
 import GameWonModal from "./_components/modal/game-won-modal";
@@ -139,28 +140,31 @@ export default function Home() {
   // Show completion summary if they've played before
   if (hasPlayedBefore && completionTime !== null) {
     return (
-      <div className="flex flex-col items-center w-11/12 md:w-3/4 lg:w-7/12 mx-auto mt-14">
-        <h1 className="text-black text-4xl font-semibold my-4 ml-4">
-          Connections
-        </h1>
-        <hr className="mb-4 md:mb-4 w-full"></hr>
-        <div className="text-center p-8">
-          <h2 className="text-black text-3xl font-semibold mb-6">
-            🎉 Game Complete! 🎉
-          </h2>
-          <div className="bg-green-100 rounded-lg p-6 mb-4">
-            <p className="text-black text-xl mb-2">
-              <strong>Time:</strong> {formatTime(completionTime)}
-            </p>
-            <p className="text-black text-lg">
-              You completed the puzzle in {formatTime(completionTime)}!
+      <>
+        <EmojiRain />
+        <div className="relative flex flex-col items-center w-11/12 md:w-3/4 lg:w-7/12 mx-auto mt-14 z-10">
+          <h1 className="text-black text-4xl font-semibold my-4 ml-4">
+            Connections
+          </h1>
+          <hr className="mb-4 md:mb-4 w-full"></hr>
+          <div className="text-center p-8">
+            <h2 className="text-black text-3xl font-semibold mb-6">
+              🎉Game Complete!🎉
+            </h2>
+            <div className="bg-green-100 rounded-lg p-6 mb-4">
+              <p className="text-black text-xl mb-2">
+                <strong>Time:</strong> {formatTime(completionTime)}
+              </p>
+              <p className="text-black text-lg">
+                You completed the puzzle in {formatTime(completionTime)}!
+              </p>
+            </div>
+            <p className="text-black text-sm mt-4">
+              No cheating you naughty naughty 😉 You can only play one time 🤭
             </p>
           </div>
-          <p className="text-black text-sm mt-4">
-            No cheating you naughty naughty 😉 You can only play one time 🤭
-          </p>
         </div>
-      </div>
+      </>
     );
   }
 
