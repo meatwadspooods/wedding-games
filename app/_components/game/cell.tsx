@@ -24,10 +24,13 @@ export default function Cell(props: CellProps) {
 
   return (
     <button
-      className={`${bgColor} py-6 rounded-md break-all px-1 transition ease-in-out ${guessAnimation} ${wrongGuessAnimation}`}
+      className={`${bgColor} py-6 rounded-md px-2 transition ease-in-out ${guessAnimation} ${wrongGuessAnimation}`}
       onClick={handleClick}
     >
-      <h2 className={`${textColor} text-xs md:text-lg text-center font-bold`}>
+      <h2
+        className={`${textColor} text-center font-bold`}
+        style={{ fontSize: 'clamp(0.65rem, 2.5vw, 1.125rem)' }}
+      >
         {props.cellValue.word.toUpperCase()}
       </h2>
     </button>
