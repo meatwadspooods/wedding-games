@@ -4,6 +4,7 @@ import { useCallback, useState } from "react";
 import ControlButton from "./_components/button/control-button";
 import EmojiRain from "./_components/emoji-rain";
 import Grid from "./_components/game/grid";
+import GuessHistory from "./_components/guess-history";
 import GameLostModal from "./_components/modal/game-lost-modal";
 import GameWonModal from "./_components/modal/game-won-modal";
 import Popup from "./_components/popup";
@@ -158,6 +159,9 @@ export default function Home() {
               <p className="text-black text-lg">
                 You completed the puzzle in {formatTime(completionTime)}!
               </p>
+            </div>
+            <div className="flex justify-center mb-4">
+              <GuessHistory guessHistory={guessHistoryRef.current} />
             </div>
             <p className="text-black text-sm mt-4">
               No cheating you naughty naughty 😉 You can only play one time 🤭
