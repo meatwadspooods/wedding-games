@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useState } from "react";
+import Image from "next/image";
 import ControlButton from "./_components/button/control-button";
 import Grid from "./_components/game/grid";
 import GameLostModal from "./_components/modal/game-lost-modal";
@@ -141,9 +142,12 @@ export default function Home() {
             You naughty, naughty, you only get to play once 🤭
           </h2>
           <div className="mb-4 flex justify-center">
-            <img
+            <Image
               src="https://media.tenor.com/jAQC2QP4HXIAAAAC/you-naughty-naughty-pointing.gif"
               alt="You naughty naughty pointing finger"
+              width={320}
+              height={620}
+              unoptimized
               className="max-w-xs w-full"
             />
           </div>
