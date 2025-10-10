@@ -14,8 +14,21 @@ export default function useGameLogic() {
   const [isLost, setIsLost] = useState(false);
   const [mistakesRemaining, setMistakesRemaning] = useState(4);
   const guessHistoryRef = useRef<Word[][]>([]);
+  const [hasPlayedBefore, setHasPlayedBefore] = useState(false);
 
   useEffect(() => {
+    // Check if user has played before (unless they have ?test in URL)
+    const urlParams = new URLSearchParams(window.location.search);
+    const isTestMode = urlParams.has('test');
+
+    if (!isTestMode) {
+      const played = localStorage.getItem('connections-played');
+      if (played === 'true') {
+        setHasPlayedBefore(true);
+        return;
+      }
+    }
+
     const words: Word[] = categories
       .map((category) =>
         category.items.map((word) => ({ word: word, level: category.level }))
@@ -129,6 +142,8 @@ export default function useGameLogic() {
   const handleWin = async () => {
     await delay(1000);
     setIsWon(true);
+    // Mark as played in localStorage
+    localStorage.setItem('connections-played', 'true');
   };
 
   return {
@@ -145,5 +160,6 @@ export default function useGameLogic() {
     getSubmitResult,
     handleLoss,
     handleWin,
+    hasPlayedBefore,
   };
 }

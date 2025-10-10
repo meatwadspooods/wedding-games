@@ -28,6 +28,7 @@ export default function Home() {
     getSubmitResult,
     handleWin,
     handleLoss,
+    hasPlayedBefore,
   } = useGameLogic();
 
   const [showGameWonModal, setShowGameWonModal] = useState(false);
@@ -126,6 +127,26 @@ export default function Home() {
       return inProgressButtons;
     }
   };
+
+  // Show "already played" message if they've played before
+  if (hasPlayedBefore) {
+    return (
+      <div className="flex flex-col items-center w-11/12 md:w-3/4 lg:w-7/12 mx-auto mt-14">
+        <h1 className="text-black text-4xl font-semibold my-4 ml-4">
+          Connections
+        </h1>
+        <hr className="mb-4 md:mb-4 w-full"></hr>
+        <div className="text-center p-8">
+          <h2 className="text-black text-2xl font-semibold mb-4">
+            You've already played!
+          </h2>
+          <p className="text-black mb-4">
+            This puzzle can only be solved once. Thanks for playing!
+          </p>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <>
