@@ -15,6 +15,8 @@ export default function useGameLogic() {
   const [mistakesRemaining, setMistakesRemaning] = useState(4);
   const guessHistoryRef = useRef<Word[][]>([]);
   const [hasPlayedBefore, setHasPlayedBefore] = useState(false);
+  const [startTime, setStartTime] = useState<number | null>(null);
+  const [completionTime, setCompletionTime] = useState<number | null>(null);
 
   useEffect(() => {
     // Check if user has played before (unless they have ?test in URL)
@@ -25,6 +27,11 @@ export default function useGameLogic() {
       const played = localStorage.getItem('connections-played');
       if (played === 'true') {
         setHasPlayedBefore(true);
+        // Load saved completion time
+        const savedTime = localStorage.getItem('connections-completion-time');
+        if (savedTime) {
+          setCompletionTime(parseInt(savedTime));
+        }
         return;
       }
     }
@@ -35,6 +42,8 @@ export default function useGameLogic() {
       )
       .flat();
     setGameWords(shuffleArray(words));
+    // Start timer when game loads
+    setStartTime(Date.now());
   }, []);
 
   const selectWord = (word: Word): void => {
@@ -142,8 +151,14 @@ export default function useGameLogic() {
   const handleWin = async () => {
     await delay(1000);
     setIsWon(true);
-    // Mark as played in localStorage
-    localStorage.setItem('connections-played', 'true');
+    // Calculate completion time
+    if (startTime) {
+      const timeElapsed = Math.floor((Date.now() - startTime) / 1000); // in seconds
+      setCompletionTime(timeElapsed);
+      // Mark as played in localStorage
+      localStorage.setItem('connections-played', 'true');
+      localStorage.setItem('connections-completion-time', timeElapsed.toString());
+    }
   };
 
   return {
@@ -161,5 +176,6 @@ export default function useGameLogic() {
     handleLoss,
     handleWin,
     hasPlayedBefore,
+    completionTime,
   };
 }
