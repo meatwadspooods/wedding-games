@@ -140,19 +140,12 @@ export default function Home() {
           <h2 className="text-black text-2xl font-semibold mb-4">
             You naughty, naughty, you only get to play once 🤭
           </h2>
-          <div
-            className="tenor-gif-embed mb-4"
-            data-postid="17657303"
-            data-share-method="host"
-            data-aspect-ratio="0.515625"
-            data-width="100%"
-          >
-            <a href="https://tenor.com/view/you-naughty-naughty-pointing-smile-you-gif-17657303">
-              You Naughty Naughty Pointing GIF
-            </a> from{' '}
-            <a href="https://tenor.com/search/you+naughty+naughty-gifs">
-              You Naughty Naughty GIFs
-            </a>
+          <div className="mb-4 flex justify-center">
+            <img
+              src="https://media.tenor.com/jAQC2QP4HXIAAAAC/you-naughty-naughty-pointing.gif"
+              alt="You naughty naughty pointing finger"
+              className="max-w-xs w-full"
+            />
           </div>
         </div>
       </div>
