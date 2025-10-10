@@ -157,7 +157,7 @@ export default function Home() {
             </p>
           </div>
           <p className="text-black text-sm mt-4">
-            Thanks for playing! This puzzle can only be solved once.
+            No cheating you naughty naughty 😉 You can only play one time 🤭
           </p>
         </div>
       </div>
