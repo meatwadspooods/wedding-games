@@ -8,6 +8,11 @@ const config: Config = {
   ],
   theme: {
     extend: {
+      colors: {
+        'tile-bg': '#efefe6',
+        'dark-tile-bg': '#5a594e',
+        'screen-bg': '#ffffff'
+      },
       backgroundImage: {
         "gradient-radial": "radial-gradient(var(--tw-gradient-stops))",
         "gradient-conic":

@@ -10,7 +10,7 @@ type CellProps = {
 };
 
 export default function Cell(props: CellProps) {
-  const bgColor = props.cellValue.selected ? "bg-slate-500" : "bg-slate-200";
+  const bgColor = props.cellValue.selected ? "bg-green-800" : "bg-green-500";
   const textColor = props.cellValue.selected ? "text-stone-100" : "text-black";
 
   const handleClick = () => {
