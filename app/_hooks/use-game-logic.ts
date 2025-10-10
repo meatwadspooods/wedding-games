@@ -19,9 +19,9 @@ export default function useGameLogic() {
   const [completionTime, setCompletionTime] = useState<number | null>(null);
 
   useEffect(() => {
-    // Check if user has played before (unless they have ?test in URL)
+    // Check if user has played before (unless they have ?youshmia in URL)
     const urlParams = new URLSearchParams(window.location.search);
-    const isTestMode = urlParams.has('test');
+    const isTestMode = urlParams.has('youshmia');
 
     if (!isTestMode) {
       const played = localStorage.getItem('connections-played');
