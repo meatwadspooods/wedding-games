@@ -18,7 +18,7 @@
 
 body {
   color: rgb(var(--foreground-rgb));
-  background-color: oklch(96.9% 0.015 12.422);
+  background-color: white;
 }
 
 @layer utilities {
