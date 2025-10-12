@@ -3,22 +3,22 @@ import { Category } from "./_types";
 export const categories: Category[] = [
   {
     category: 'THEIR FAVORITE FOODS',
-    items: ["NIGIRI", "GALBI", "PIZZA", "PADKEEMAO"],
+    items: ["NIGIRI", "PIZZA", "GALBI", "PAD KEE MAO"],
     level: 1,
   },
   {
-    category: "DREAM DESTINATIONS",
+    category: "DREAM HONEYMOON DESTINATIONS",
     items: ["THAILAND", "ITALY", "SWITZERLAND", "TURKEY"],
     level: 2,
   },
   {
-    category: "GAMES THEY LOVE TO PLAY",
-    items: ["CARD", "BOARD", "VIDEO", "MOBILE"],
+    category: "RUSHMIA & YOUSUF'S HS SYMBOLS",
+    items: ["DOVE", "STAR", "BRIGHT", "QURAN"],
     level: 3,
   },
   {
-    category: "FIRST NAMES OF THEIR FAVORITE ARTISTS",
-    items: ["TAYLOR", "AUBREY", "SOLANA", "CLAIRE"],
+    category: "HOUSES THAT RUSHMIA AND YOUSUF LOVE",
+    items: ["SOHO", "JAPANESE", "KOREA", "YELLOW"],
     level: 4,
   },
 ];
